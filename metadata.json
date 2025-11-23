@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Nebula AI Assistant",
+  "description": "Nebula AI Assistant",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
